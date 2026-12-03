@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Backoffice</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+  <script src="./api.js"></script>
+  <script>requireAuth();</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body>
+  <header class="topbar">
+    <strong>Backoffice</strong>
+    <nav class="topbar__nav"><a href="./index.html">Ver sitio público</a><a href="#" id="logout">Cerrar sesión</a></nav>
+  </header>
+
+  <main class="content">
+    <div class="content__head">
+      <div>
+        <h1>Proyectos</h1>
+        <p>Administra tus proyectos registrados.</p>
+      </div>
+      <button type="button" id="add-btn" class="btn btn--inline">+ Agregar proyecto</button>
+    </div>
+
+    <p id="msg" class="msg" role="alert" hidden></p>
+    <p id="empty" class="empty" hidden>Aún no hay proyectos. Agrega el primero.</p>
+    <section id="projects" class="projects" aria-label="Lista de proyectos"></section>
+  </main>
+
+  <dialog id="project-dialog">
+    <form id="project-form">
+      <h2 id="dialog-title">Agregar proyecto</h2>
+      <div class="field">
+        <label for="title">Título</label>
+        <input type="text" id="title" name="title" required>
+      </div>
+      <div class="field">
+        <label for="description">Descripción</label>
+        <textarea id="description" name="description" rows="3" required></textarea>
+      </div>
+      <div class="field">
+        <label for="technologies">Tecnologías (separadas por coma)</label>
+        <input type="text" id="technologies" name="technologies" placeholder="JavaScript, Node.js">
+      </div>
+      <div class="field">
+        <label for="repository">Repositorio (URL, opcional)</label>
+        <input type="url" id="repository" name="repository" placeholder="https://github.com/...">
+      </div>
+      <p id="form-msg" class="msg" role="alert" hidden></p>
+      <div class="dialog__actions">
+        <button type="button" id="cancel-btn" class="btn btn--ghost">Cancelar</button>
+        <button type="submit" class="btn">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="./home.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backoffice</title>
+  <meta name="description" content="Portafolio de proyectos web con HTML, CSS y JavaScript">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="./portfolio.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body>
+  <noscript><p style="padding:90px 6vw;color:#fff;background:#0b1220">Activa JavaScript para ver los proyectos.</p></noscript>
+  <header class="nav">
+    <a href="#inicio" class="logo" id="logo">Inicio</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="./login.html">Backoffice</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Hola, soy</p>
+        <h1 id="hero-name">—</h1>
+        <p class="hero__role"><span id="typed"></span></p>
+        <div class="hero__cta">
+          <a class="btn" href="#proyectos">Ver mis proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <h2 data-aos="fade-up">Sobre mí</h2>
+      <div class="about" data-aos="fade-up">
+        <p id="about-text"></p>
+        <ul id="skills" class="chips"></ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <h2 data-aos="fade-up">Mis proyectos</h2>
+      <p id="status" class="status" role="status">Cargando proyectos…</p>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2 data-aos="fade-up">Contacto</h2>
+      <div class="contact" data-aos="fade-up">
+        <p>¿Tienes una idea o quieres trabajar conmigo? Escríbeme.</p>
+        <div class="hero__cta">
+          <a class="btn" id="mail-link" href="#">Enviar correo</a>
+          <a class="btn btn--ghost" id="gh-link" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p id="footer-text"></p></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+  <script src="./config.js"></script>
+  <script src="./profile.js"></script>
+  <script src="./portfolio.js"></script>
+</body>
+</html>
